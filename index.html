@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mística Natural - Shampoo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f3f0;
+            color: #4a4a4a;
+        }
+        .nav-link:hover {
+            color: #6a9955;
+        }
+        .hero-section {
+            background-image: url( img/Banner1.gif);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            margin: auto;
+            padding: 100rem 1rem;
+        }
+        .btn-primary {
+            background-color: #2d4721;
+            color: white;
+            transition: background-color 0.3s;
+        }
+        .btn-primary:hover {
+            background-color: #2d4721;
+        }
+        .table-cell-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 1rem;
+        }
+        .section-title {
+            color: #2d4721;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navegación -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">     
+            <a href="#" class="text-3xl font-bold text-gray-800">Mística Natural</a>
+            <div class="space-x-8">
+                <a href="index.html" class="nav-link text-gray-600 font-semibold">Inicio</a>
+                <a href="#Empresa" class="nav-link text-gray-600 font-semibold">Empresa</a>
+                <a href="Producto.html" class="nav-link text-gray-600 font-semibold">Productos</a>
+                <a href="Galeria.html" class="nav-link text-gray-600 font-semibold">Galería</a>
+                <a href="Contacto.html" class="nav-link text-gray-600 font-semibold">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-8">
+
+        <!-- Sección de Inicio (Hero) -->
+        <section id="inicio" class="hero-section rounded-xl shadow-lg flex items-center justify-center text-center p-16 md:p-32 my-8">
+            <div class="bg-black bg-opacity-40 rounded-xl p-8">
+                <h1 class="text-3xl md:text-5xl font-extrabold text-white leading-tight">"Una experiencia para tu cabello y tus sentidos."</h1>
+                <p class="text-lg md:text-xl text-white mt-4">Nuestros productos transforman tu rutina de cuidado capilar.</p>
+                <a href="#productos" class="btn-primary inline-block mt-6 px-8 py-3 rounded-full font-bold uppercase tracking-wide shadow-lg">Comprar ahora</a>
+            </div>
+        </section>
+
+        <!-- Sección de Historia de la Empresa -->
+        <section id="empresa" class="my-16">
+            <h2 class="text-4xl font-bold text-center section-title mb-8">Nuestra Historia</h2>
+            <div class="flex flex-col md:flex-row items-center bg-white rounded-xl shadow-lg p-6 md:p-12 space-y-6 md:space-y-0 md:space-x-8">
+                <div class="md:w-1/2">
+                    <img src="https://placehold.co/800x600/b3c6a4/4a4a4a?text=Misi%C3%B3n" alt="Foto de la empresa Mística Natural" class="table-cell-image">
+                </div>
+                <div class="md:w-1/2">
+                    <p class="text-lg leading-relaxed">Mística Natural nació de una pasión por la belleza natural y la sostenibilidad. En un mundo lleno de químicos agresivos, nos propusimos crear una línea de shampoos que no solo cuide tu cabello, sino también el planeta. Cada uno de nuestros productos es el resultado de una cuidadosa selección de ingredientes orgánicos y procesos artesanales, garantizando la más alta calidad y respeto por la naturaleza.</p>
+                </div>
+            </div>  
+        </section>
+        
+
+        <!-- Sección de Servicios y Productos -->
+        <section id="servicios" class="my-16">
+            <h2 class="text-4xl font-bold text-center section-title mb-8">Nuestros Productos</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Producto 1 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 text-center transition-transform transform hover:scale-105">
+                    <img src="img/Diseño sin título.png" alt="Shampoo Hidratante" class="w-full rounded-lg mb-4">
+                    <h3 class="text-2xl font-bold text-gray-800">Shampoo de Coco</h3>
+                    <p class="text-gray-600 my-4">Formulado para hidratar profundamente y dejar el cabello suave y brillante. Ideal para cabellos secos y dañados.</p>
+                    <a href="https://wa.me/573218662444" target="_blank" class="btn-primary inline-block px-6 py-2 rounded-full font-bold">Comprar</a>
+                </div>
+                <!-- Producto 2 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 text-center transition-transform transform hover:scale-105">
+                    <img src="img/Diseño sin título.png" alt="Shampoo Voluminizador" class="w-full rounded-lg mb-4">
+                    <h3 class="text-2xl font-bold text-gray-800">Shampoo de Lavanda</h3>
+                    <p class="text-gray-600 my-4">Añade volumen y cuerpo a tu cabello, dejándolo con una sensación de ligereza y frescura. Perfecto para cabello fino.</p>
+                    <a href="https://wa.me/573101234567" target="_blank" class="btn-primary inline-block px-6 py-2 rounded-full font-bold">Comprar</a>
+                </div>
+                <!-- Producto 3 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 text-center transition-transform transform hover:scale-105">
+                    <img src="https://placehold.co/400x400/b3c6a4/4a4a4a?text=Shampoo%20Reparador" alt="Shampoo Reparador" class="w-full rounded-lg mb-4">
+                    <h3 class="text-2xl font-bold text-gray-800">Shampoo de Romero</h3>
+                    <p class="text-gray-600 my-4">Ayuda a reparar las puntas abiertas y fortalecer la hebra capilar. Ideal para un cabello fuerte y saludable.</p>
+                    <a href="https://wa.me/573101234567" target="_blank" class="btn-primary inline-block px-6 py-2 rounded-full font-bold">Comprar</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Galería -->
+        <section id="galeria" class="my-16">
+            <h2 class="text-4xl font-bold text-center section-title mb-8">Nuestra Galería</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 bg-white rounded-xl shadow-lg p-6">
+                <img src="img/Logo.png" alt="Imagen de producto 1" class="w-full h-auto rounded-lg">
+                <img src="https://placehold.co/600x600/b3c6a4/4a4a4a?text=Imagen%202" alt="Imagen de producto 2" class="w-full h-auto rounded-lg">
+                <img src="https://placehold.co/600x600/b3c6a4/4a4a4a?text=Imagen%203" alt="Imagen de producto 3" class="w-full h-auto rounded-lg">
+                <img src="https://placehold.co/600x600/b3c6a4/4a4a4a?text=Imagen%204" alt="Imagen de producto 4" class="w-full h-auto rounded-lg">
+                <img src="https://placehold.co/600x600/b3c6a4/4a4a4a?text=Imagen%205" alt="Imagen de producto 5" class="w-full h-auto rounded-lg">
+                <img src="https://placehold.co/600x600/b3c6a4/4a4a4a?text=Imagen%206" alt="Imagen de producto 6" class="w-full h-auto rounded-lg">
+            </div>
+        </section>
+
+        <!-- Sección de Contacto -->
+        <section id="contacto" class="my-16">
+            <h2 class="text-4xl font-bold text-center section-title mb-8">Contacto</h2>
+            <div class="bg-white rounded-xl shadow-lg p-6 md:p-12">
+                <form id="contactForm">
+                    <div class="mb-6">
+                        <label for="name" class="block text-gray-700 font-bold mb-2">Nombre</label>
+                        <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-green-500">
+                    </div>
+                    <div class="mb-6">
+                        <label for="email" class="block text-gray-700 font-bold mb-2">Email</label>
+                        <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-green-500">
+                    </div>
+                    <div class="mb-6">
+                        <label for="phone" class="block text-gray-700 font-bold mb-2">Teléfono</label>
+                        <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-green-500">
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-gray-700 font-bold mb-2">Mensaje</label>
+                        <textarea id="message" name="message" rows="4" required class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-green-500"></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn-primary px-8 py-3 rounded-full font-bold uppercase tracking-wide shadow-lg">Enviar Mensaje</button>
+                    </div>
+                </form>
+                <div id="form-message" class="mt-6 text-center hidden"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center py-6">
+        <p>&copy; 2024 Mística Natural. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const formMessage = document.getElementById('form-message');
+            formMessage.textContent = 'Mensaje enviado. ¡Gracias por contactarnos!';
+            formMessage.classList.remove('hidden');
+            formMessage.classList.add('text-green-500', 'font-bold');
+
+            // Reset form after 3 seconds
+            setTimeout(() => {
+                this.reset();
+                formMessage.classList.add('hidden');
+            }, 3000);
+        });
+
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
